@@ -1,0 +1,87 @@
+﻿#,Timestamp,RelTime_ms,EventType,URL,X,Y,Button,IsRageClick,IsDeadClick,IsDoubleClick,ElementTag,ElementId,ElementClasses,ElementText,ElementHref,ScrollDir,ScrollPx,ScrollPct,ScrollSpeedPxS,DocHeight,KeyCount,TimeSpentMs,ViewportW,ViewportH,WebVitalMetric,WebVitalValue,IdleDurationMs,HoverDurationMs,FormAction,NavTiming_TTFB,NavTiming_LoadMs,MediaTag,MediaCurrentTime,Extra
+1,2026-04-13T13:55:51.208Z,76,PAGE_ENTER,"https://archive.org/search?query=darwin+evolution",,,,,,,,"","","","",,,,,4786,,,1920,937,,,,,"",,,,,"{}"
+2,2026-04-13T13:55:51.517Z,385,NAV_TIMING,"https://archive.org/search?query=darwin+evolution",,,,,,,,"","","","",,,,,,,,,,,,,,"",903,412,,,"{}"
+3,2026-04-13T13:55:51.584Z,452,WEB_VITAL,"https://archive.org/search?query=darwin+evolution",,,,,,,,"","","","",,,,,,,,,,CLS,0.0026,,,"",,,,,"{}"
+4,2026-04-13T13:55:52.763Z,1631,FIRST_INTERACTION,"https://archive.org/search?query=darwin+evolution",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+5,2026-04-13T13:55:53.813Z,2681,SCROLL_START,"https://archive.org/search?query=darwin+evolution",,,,,,,,"","","","",,,0,,4786,,,,937,,,,,"",,,,,"{}"
+6,2026-04-13T13:55:54.151Z,3019,SCROLL_END,"https://archive.org/search?query=darwin+evolution",,,,,,,,"","","","",down,331,16,302,4786,,,,937,,,,338,"",,,,,"{}"
+7,2026-04-13T13:55:55.014Z,3882,CLICK,"https://archive.org/search?query=darwin+evolution",810,415,0,,YES,,app-root,"","","","",,,,,,,,1920,937,,,,,"",,,,,"{}"
+8,2026-04-13T13:55:56.190Z,5058,ELEMENT_HOVER,"https://archive.org/search?query=darwin+evolution",,,,,,,app-root,"","","","",,,,,,,,,,,,,3134,"",,,,,"{}"
+9,2026-04-13T13:55:56.665Z,5533,LINK_HOVER,"https://archive.org/search?query=darwin+evolution",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+10,2026-04-13T13:55:56.851Z,5719,LINK_HOVER,"https://archive.org/search?query=darwin+evolution",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+11,2026-04-13T13:55:56.900Z,5768,PAGE_LEAVE,"https://archive.org/search?query=darwin+evolution",,,,,,,,"","","","",,,,,,,9670,,,,,,,"",,,,,"{}"
+12,2026-04-13T13:55:58.856Z,7724,TAB_HIDDEN,"https://archive.org/search?query=darwin+evolution",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+13,2026-04-13T13:55:58.922Z,7790,PAGE_ENTER,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,1799,,,1920,937,,,,,"",,,,,"{}"
+14,2026-04-13T13:55:59.163Z,8031,NAV_TIMING,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,,,,,,,,,,"",2928,7741,,,"{}"
+15,2026-04-13T13:55:59.175Z,8043,WEB_VITAL,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,,,,,,CLS,0.0042,,,"",,,,,"{}"
+16,2026-04-13T13:55:59.243Z,8111,WEB_VITAL,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,,,,,,LCP,2371,,,"",,,,,"{}"
+17,2026-04-13T13:56:00.553Z,9421,FIRST_INTERACTION,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+18,2026-04-13T13:56:01.056Z,9924,SCROLL_START,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,0,,1799,,,,937,,,,,"",,,,,"{}"
+19,2026-04-13T13:56:01.138Z,10006,SCROLL_MILESTONE,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,1799,,,,,,,,,"",,,,,"{}"
+20,2026-04-13T13:56:01.693Z,10561,SCROLL_END,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",down,581,34,598,1799,,,,937,,,,555,"",,,,,"{}"
+21,2026-04-13T13:56:02.394Z,11262,SCROLL_START,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,34,,1799,,,,937,,,,,"",,,,,"{}"
+22,2026-04-13T13:56:02.480Z,11348,SCROLL_MILESTONE,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,1799,,,,,,,,,"",,,,,"{}"
+23,2026-04-13T13:56:03.595Z,12463,SCROLL_END,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",down,161,48,387,1799,,,,937,,,,1115,"",,,,,"{}"
+24,2026-04-13T13:56:04.049Z,12917,LINK_HOVER,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+25,2026-04-13T13:56:04.487Z,13355,LINK_HOVER,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+26,2026-04-13T13:56:04.682Z,13550,LINK_HOVER,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+27,2026-04-13T13:56:05.064Z,13932,LINK_HOVER,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+28,2026-04-13T13:56:06.323Z,15191,ELEMENT_HOVER,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,section,"","boxy white-bg item-download-options","DOWNLOAD OPTIONS
+download
+ 1 file
+CHOCR 
+download
+","",,,,,,,,,,,,,1269,"",,,,,"{}"
+29,2026-04-13T13:56:06.561Z,15429,LINK_HOVER,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+30,2026-04-13T13:56:06.999Z,15867,LINK_HOVER,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+31,2026-04-13T13:56:07.166Z,16034,LINK_HOVER,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+32,2026-04-13T13:56:08.308Z,17176,ELEMENT_HOVER,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,a,"","format-summary download-pill","FULL TEXT 
+download","/stream/OriginOfSpecies-CharlesDarwin/darwinorigin_djvu.txt",,,,,,,,,,,,,1833,"",,,,,"{}"
+33,2026-04-13T13:56:08.853Z,17721,LINK_HOVER,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+34,2026-04-13T13:56:09.170Z,18038,FOCUS,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,a,"","format-summary download-pill","FULL TEXT 
+download","/stream/OriginOfSpecies-CharlesDarwin/darwinorigin_djvu.txt",,,,,,,,,,,,,,"",,,,,"{}"
+35,2026-04-13T13:56:09.914Z,18782,CLICK,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",1050,454,0,,,,span,"","iconochive-download","","/stream/OriginOfSpecies-CharlesDarwin/darwinorigin_djvu.txt",,,,,,,,1920,937,,,,,"",,,,,"{}"
+36,2026-04-13T13:56:09.973Z,18841,WEB_VITAL,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,,,,,,FID,7,,,"",,,,,"{}"
+37,2026-04-13T13:56:10.040Z,18908,PAGE_LEAVE,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,,,5528,,,,,,,"",,,,,"{}"
+38,2026-04-13T13:56:10.681Z,19549,TAB_HIDDEN,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+39,2026-04-13T13:56:10.759Z,19627,PAGE_ENTER,"https://archive.org/stream/OriginOfSpecies-CharlesDarwin/darwinorigin_djvu.txt",,,,,,,,"","","","",,,,,52623,,,1920,937,,,,,"",,,,,"{}"
+40,2026-04-13T13:56:10.863Z,19731,NAV_TIMING,"https://archive.org/stream/OriginOfSpecies-CharlesDarwin/darwinorigin_djvu.txt",,,,,,,,"","","","",,,,,,,,,,,,,,"",844,5169,,,"{}"
+41,2026-04-13T13:56:12.327Z,21195,FIRST_INTERACTION,"https://archive.org/stream/OriginOfSpecies-CharlesDarwin/darwinorigin_djvu.txt",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+42,2026-04-13T13:56:12.997Z,21865,SCROLL_START,"https://archive.org/stream/OriginOfSpecies-CharlesDarwin/darwinorigin_djvu.txt",,,,,,,,"","","","",,,0,,52623,,,,937,,,,,"",,,,,"{}"
+43,2026-04-13T13:56:13.757Z,22625,SCROLL_END,"https://archive.org/stream/OriginOfSpecies-CharlesDarwin/darwinorigin_djvu.txt",,,,,,,,"","","","",down,116,0,267,52623,,,,937,,,,760,"",,,,,"{}"
+44,2026-04-13T13:56:14.343Z,23211,ELEMENT_HOVER,"https://archive.org/stream/OriginOfSpecies-CharlesDarwin/darwinorigin_djvu.txt",,,,,,,pre,"","","INOLO JOlEOINSIN 
+
+
+Charles Darwin 
+
+
+BIBLIOTECA D","",,,,,,,,,,,,,1322,"",,,,,"{}"
+45,2026-04-13T13:56:14.826Z,23694,LINK_HOVER,"https://archive.org/stream/OriginOfSpecies-CharlesDarwin/darwinorigin_djvu.txt",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+46,2026-04-13T13:56:15.182Z,24050,LINK_HOVER,"https://archive.org/stream/OriginOfSpecies-CharlesDarwin/darwinorigin_djvu.txt",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+47,2026-04-13T13:56:15.215Z,24083,PAGE_LEAVE,"https://archive.org/stream/OriginOfSpecies-CharlesDarwin/darwinorigin_djvu.txt",,,,,,,,"","","","",,,,,,,8834,,,,,,,"",,,,,"{}"
+48,2026-04-13T13:56:15.470Z,24338,TAB_HIDDEN,"https://archive.org/stream/OriginOfSpecies-CharlesDarwin/darwinorigin_djvu.txt",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+49,2026-04-13T13:56:15.795Z,24663,TAB_VISIBLE,"https://archive.org/stream/OriginOfSpecies-CharlesDarwin/darwinorigin_djvu.txt",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+50,2026-04-13T13:56:17.196Z,26064,PAGE_ENTER,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,1799,,,1920,937,,,,,"",,,,,"{}"
+51,2026-04-13T13:56:17.318Z,26186,NAV_TIMING,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,,,,,,,,,,"",718,4096,,,"{}"
+52,2026-04-13T13:56:17.741Z,26609,FIRST_INTERACTION,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+53,2026-04-13T13:56:18.385Z,27253,SCROLL_START,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,0,,1799,,,,937,,,,,"",,,,,"{}"
+54,2026-04-13T13:56:18.395Z,27263,SCROLL_MILESTONE,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,1799,,,,,,,,,"",,,,,"{}"
+55,2026-04-13T13:56:19.094Z,27962,SCROLL_END,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",down,472,63,679,1799,,,,937,,,,699,"",,,,,"{}"
+56,2026-04-13T13:56:19.413Z,28281,LINK_HOVER,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+57,2026-04-13T13:56:20.746Z,29614,ELEMENT_HOVER,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,a,"","format-summary download-pill","PDF 
+download","/download/OriginOfSpecies-CharlesDarwin/darwinorigin.pdf",,,,,,,,,,,,,1450,"",,,,,"{}"
+58,2026-04-13T13:56:20.856Z,29724,LINK_HOVER,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+59,2026-04-13T13:56:22.580Z,31448,ELEMENT_HOVER,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,a,"","format-summary download-pill","PDF 
+download","/download/OriginOfSpecies-CharlesDarwin/darwinorigin.pdf",,,,,,,,,,,,,1528,"",,,,,"{}"
+60,2026-04-13T13:56:22.755Z,31623,LINK_HOVER,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+61,2026-04-13T13:56:22.870Z,31738,FOCUS,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,a,"","format-summary download-pill","PDF 
+download","/download/OriginOfSpecies-CharlesDarwin/darwinorigin.pdf",,,,,,,,,,,,,,"",,,,,"{}"
+62,2026-04-13T13:56:24.053Z,32921,CLICK,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",1002,350,0,,,,a,"","iconochive-download","","/download/OriginOfSpecies-CharlesDarwin/darwinorigin.pdf",,,,,,,,1920,937,,,,,"",,,,,"{}"
+63,2026-04-13T13:56:24.069Z,32937,WEB_VITAL,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,,,,,,FID,6,,,"",,,,,"{}"
+64,2026-04-13T13:56:24.120Z,32988,PAGE_LEAVE,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,,,6174,,,,,,,"",,,,,"{}"
+65,2026-04-13T13:56:24.961Z,33829,TAB_HIDDEN,"https://archive.org/details/OriginOfSpecies-CharlesDarwin",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+66,2026-04-13T13:56:25.038Z,33906,PAGE_ENTER,"https://dn893732.ca.archive.org/0/items/OriginOfSpecies-CharlesDarwin/darwinorigin.pdf",,,,,,,,"","","","",,,,,730,,,1920,937,,,,,"",,,,,"{}"
+67,2026-04-13T13:56:25.400Z,34268,NAV_TIMING,"https://dn893732.ca.archive.org/0/items/OriginOfSpecies-CharlesDarwin/darwinorigin.pdf",,,,,,,,"","","","",,,,,,,,,,,,,,"",1774,2857,,,"{}"
+68,2026-04-13T13:56:26.698Z,35566,ELEMENT_HOVER,"https://dn893732.ca.archive.org/0/items/OriginOfSpecies-CharlesDarwin/darwinorigin.pdf",,,,,,,,"","","","",,,,,,,,,,,,,1166,"",,,,,"{}"
+69,2026-04-13T13:56:26.765Z,35633,PAGE_LEAVE,"https://dn893732.ca.archive.org/0/items/OriginOfSpecies-CharlesDarwin/darwinorigin.pdf",,,,,,,,"","","","",,,,,,,7270,,,,,,,"",,,,,"{}"
+70,2026-04-13T13:56:27.584Z,36452,TAB_HIDDEN,"https://dn893732.ca.archive.org/0/items/OriginOfSpecies-CharlesDarwin/darwinorigin.pdf",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"

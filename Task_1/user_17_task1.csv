@@ -1,0 +1,51 @@
+﻿#,Timestamp,RelTime_ms,EventType,URL,X,Y,Button,IsRageClick,IsDeadClick,IsDoubleClick,ElementTag,ElementId,ElementClasses,ElementText,ElementHref,ScrollDir,ScrollPx,ScrollPct,ScrollSpeedPxS,DocHeight,KeyCount,TimeSpentMs,ViewportW,ViewportH,WebVitalMetric,WebVitalValue,IdleDurationMs,HoverDurationMs,FormAction,NavTiming_TTFB,NavTiming_LoadMs,MediaTag,MediaCurrentTime,Extra
+1,2026-04-11T15:23:57.438Z,47,PAGE_ENTER,"https://archive.org/search?query=darwin+expression+emotions",,,,,,,,"","","","",,,,,4904,,,1536,864,,,,,"",,,,,"{}"
+2,2026-04-11T15:23:57.629Z,238,NAV_TIMING,"https://archive.org/search?query=darwin+expression+emotions",,,,,,,,"","","","",,,,,,,,,,,,,,"",556,885,,,"{}"
+3,2026-04-11T15:23:57.655Z,264,WEB_VITAL,"https://archive.org/search?query=darwin+expression+emotions",,,,,,,,"","","","",,,,,,,,,,CLS,0.002,,,"",,,,,"{}"
+4,2026-04-11T15:23:57.693Z,302,WEB_VITAL,"https://archive.org/search?query=darwin+expression+emotions",,,,,,,,"","","","",,,,,,,,,,CLS,0.0022,,,"",,,,,"{}"
+5,2026-04-11T15:23:59.441Z,2050,FIRST_INTERACTION,"https://archive.org/search?query=darwin+expression+emotions",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+6,2026-04-11T15:23:59.946Z,2555,SCROLL_START,"https://archive.org/search?query=darwin+expression+emotions",,,,,,,,"","","","",,,0,,4904,,,,864,,,,,"",,,,,"{}"
+7,2026-04-11T15:24:00.872Z,3481,SCROLL_END,"https://archive.org/search?query=darwin+expression+emotions",,,,,,,,"","","","",down,597,28,514,4904,,,,864,,,,926,"",,,,,"{}"
+8,2026-04-11T15:24:01.426Z,4035,SCROLL_START,"https://archive.org/search?query=darwin+expression+emotions",,,,,,,,"","","","",,,28,,4904,,,,864,,,,,"",,,,,"{}"
+9,2026-04-11T15:24:01.807Z,4416,SCROLL_END,"https://archive.org/search?query=darwin+expression+emotions",,,,,,,,"","","","",up,119,15,196,4904,,,,864,,,,381,"",,,,,"{}"
+10,2026-04-11T15:24:03.366Z,5975,ELEMENT_HOVER,"https://archive.org/search?query=darwin+expression+emotions",,,,,,,app-root,"","","","",,,,,,,,,,,,,2517,"",,,,,"{}"
+11,2026-04-11T15:24:03.662Z,6271,LINK_HOVER,"https://archive.org/search?query=darwin+expression+emotions",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+12,2026-04-11T15:24:03.676Z,6285,WEB_VITAL,"https://archive.org/search?query=darwin+expression+emotions",,,,,,,,"","","","",,,,,,,,,,FID,3,,,"",,,,,"{}"
+13,2026-04-11T15:24:03.772Z,6381,PAGE_LEAVE,"https://archive.org/search?query=darwin+expression+emotions",,,,,,,,"","","","",,,,,,,14794,,,,,,,"",,,,,"{}"
+14,2026-04-11T15:24:05.412Z,8021,TAB_HIDDEN,"https://archive.org/search?query=darwin+expression+emotions",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+15,2026-04-11T15:24:05.473Z,8082,PAGE_ENTER,"https://archive.org/details/variationofanima00darwuoft",,,,,,,,"","","","",,,,,1749,,,1536,864,,,,,"",,,,,"{}"
+16,2026-04-11T15:24:05.797Z,8406,NAV_TIMING,"https://archive.org/details/variationofanima00darwuoft",,,,,,,,"","","","",,,,,,,,,,,,,,"",481,7390,,,"{}"
+17,2026-04-11T15:24:06.476Z,9085,FIRST_INTERACTION,"https://archive.org/details/variationofanima00darwuoft",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+18,2026-04-11T15:24:07.228Z,9837,SCROLL_START,"https://archive.org/details/variationofanima00darwuoft",,,,,,,,"","","","",,,0,,1749,,,,864,,,,,"",,,,,"{}"
+19,2026-04-11T15:24:07.245Z,9854,SCROLL_MILESTONE,"https://archive.org/details/variationofanima00darwuoft",,,,,,,,"","","","",,,,,1749,,,,,,,,,"",,,,,"{}"
+20,2026-04-11T15:24:07.874Z,10483,SCROLL_END,"https://archive.org/details/variationofanima00darwuoft",,,,,,,,"","","","",down,271,52,596,1749,,,,864,,,,629,"",,,,,"{}"
+21,2026-04-11T15:24:07.925Z,10534,WEB_VITAL,"https://archive.org/details/variationofanima00darwuoft",,,,,,,,"","","","",,,,,,,,,,CLS,0.0029,,,"",,,,,"{}"
+22,2026-04-11T15:24:09.022Z,11631,SCROLL_START,"https://archive.org/details/variationofanima00darwuoft",,,,,,,,"","","","",,,52,,1749,,,,864,,,,,"",,,,,"{}"
+23,2026-04-11T15:24:09.624Z,12233,SCROLL_END,"https://archive.org/details/variationofanima00darwuoft",,,,,,,,"","","","",down,219,66,366,1749,,,,864,,,,602,"",,,,,"{}"
+24,2026-04-11T15:24:09.955Z,12564,LINK_HOVER,"https://archive.org/details/variationofanima00darwuoft",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+25,2026-04-11T15:24:10.067Z,12676,LINK_HOVER,"https://archive.org/details/variationofanima00darwuoft",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+26,2026-04-11T15:24:10.296Z,12905,LINK_HOVER,"https://archive.org/details/variationofanima00darwuoft",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+27,2026-04-11T15:24:10.783Z,13392,LINK_HOVER,"https://archive.org/details/variationofanima00darwuoft",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+28,2026-04-11T15:24:12.098Z,14707,ELEMENT_HOVER,"https://archive.org/details/variationofanima00darwuoft",,,,,,,section,"","boxy white-bg item-download-options","DOWNLOAD OPTIONS
+download
+ 1 file
+CHOCR 
+download
+","",,,,,,,,,,,,,3076,"",,,,,"{}"
+29,2026-04-11T15:24:12.500Z,15109,LINK_HOVER,"https://archive.org/details/variationofanima00darwuoft",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+30,2026-04-11T15:24:13.452Z,16061,ELEMENT_HOVER,"https://archive.org/details/variationofanima00darwuoft",,,,,,,a,"","format-summary download-pill","KINDLE 
+download","/download/variationofanima00darwuoft/variationofanima00darwuoft.mobi",,,,,,,,,,,,,2948,"",,,,,"{}"
+31,2026-04-11T15:24:13.928Z,16537,LINK_HOVER,"https://archive.org/details/variationofanima00darwuoft",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+32,2026-04-11T15:24:14.435Z,17044,SCROLL_START,"https://archive.org/details/variationofanima00darwuoft",,,,,,,,"","","","",,,66,,1749,,,,864,,,,,"",,,,,"{}"
+33,2026-04-11T15:24:15.046Z,17655,SCROLL_END,"https://archive.org/details/variationofanima00darwuoft",,,,,,,,"","","","",down,187,60,223,1749,,,,864,,,,611,"",,,,,"{}"
+34,2026-04-11T15:24:16.497Z,19106,ELEMENT_HOVER,"https://archive.org/details/variationofanima00darwuoft",,,,,,,dd,"","","origin of species, natural history","",,,,,,,,,,,,,1036,"",,,,,"{}"
+35,2026-04-11T15:24:16.973Z,19582,LINK_HOVER,"https://archive.org/details/variationofanima00darwuoft",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+36,2026-04-11T15:24:17.565Z,20174,LINK_HOVER,"https://archive.org/details/variationofanima00darwuoft",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+37,2026-04-11T15:24:17.733Z,20342,FOCUS,"https://archive.org/details/variationofanima00darwuoft",,,,,,,button,"","BRicon book_right book_flip_next","Flip right","",,,,,,,,,,,,,,"",,,,,"{}"
+38,2026-04-11T15:24:18.455Z,21064,CLICK,"https://archive.org/details/variationofanima00darwuoft",1299,485,0,,,,button,"","BRicon book_right book_flip_next","Flip right","",,,,,,,,1536,864,,,,,"",,,,,"{}"
+39,2026-04-11T15:24:20.521Z,23130,CLICK,"https://archive.org/details/variationofanima00darwuoft/page/n1/mode/2up",1265,503,0,,,,div,"","BRicon book_right book_flip_next","","",,,,,,,,1536,864,,,,,"",,,,,"{}"
+40,2026-04-11T15:24:22.200Z,24809,ELEMENT_HOVER,"https://archive.org/details/variationofanima00darwuoft/page/n1/mode/2up",,,,,,,br-mode-2up,"","br-mode-2up__root BRmode2up","Título original: Autobiography
+
+Charles Darwin, 18","",,,,,,,,,,,,,2344,"",,,,,"{}"
+41,2026-04-11T15:24:22.219Z,24828,PAGE_LEAVE,"https://archive.org/details/variationofanima00darwuoft/page/n1/mode/2up",,,,,,,,"","","","",,,,,,,9295,,,,,,,"",,,,,"{}"
+42,2026-04-11T15:24:22.804Z,25413,TAB_HIDDEN,"https://archive.org/details/variationofanima00darwuoft/page/n1/mode/2up",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"

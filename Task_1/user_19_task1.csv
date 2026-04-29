@@ -1,0 +1,60 @@
+﻿#,Timestamp,RelTime_ms,EventType,URL,X,Y,Button,IsRageClick,IsDeadClick,IsDoubleClick,ElementTag,ElementId,ElementClasses,ElementText,ElementHref,ScrollDir,ScrollPx,ScrollPct,ScrollSpeedPxS,DocHeight,KeyCount,TimeSpentMs,ViewportW,ViewportH,WebVitalMetric,WebVitalValue,IdleDurationMs,HoverDurationMs,FormAction,NavTiming_TTFB,NavTiming_LoadMs,MediaTag,MediaCurrentTime,Extra
+1,2026-04-11T09:44:10.119Z,35,PAGE_ENTER,"https://archive.org/search?query=origin+of+species",,,,,,,,"","","","",,,,,4881,,,1536,864,,,,,"",,,,,"{}"
+2,2026-04-11T09:44:10.509Z,425,NAV_TIMING,"https://archive.org/search?query=origin+of+species",,,,,,,,"","","","",,,,,,,,,,,,,,"",435,1265,,,"{}"
+3,2026-04-11T09:44:10.528Z,444,WEB_VITAL,"https://archive.org/search?query=origin+of+species",,,,,,,,"","","","",,,,,,,,,,CLS,0.0002,,,"",,,,,"{}"
+4,2026-04-11T09:44:10.573Z,489,WEB_VITAL,"https://archive.org/search?query=origin+of+species",,,,,,,,"","","","",,,,,,,,,,CLS,0.0021,,,"",,,,,"{}"
+5,2026-04-11T09:44:11.927Z,1843,FIRST_INTERACTION,"https://archive.org/search?query=origin+of+species",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+6,2026-04-11T09:44:12.310Z,2226,SCROLL_START,"https://archive.org/search?query=origin+of+species",,,,,,,,"","","","",,,0,,4881,,,,864,,,,,"",,,,,"{}"
+7,2026-04-11T09:44:12.755Z,2671,SCROLL_END,"https://archive.org/search?query=origin+of+species",,,,,,,,"","","","",down,56,15,292,4881,,,,864,,,,445,"",,,,,"{}"
+8,2026-04-11T09:44:14.115Z,4031,CLICK,"https://archive.org/search?query=origin+of+species",877,423,0,,YES,,app-root,"","","","",,,,,,,,1536,864,,,,,"",,,,,"{}"
+9,2026-04-11T09:44:15.801Z,5717,ELEMENT_HOVER,"https://archive.org/search?query=origin+of+species",,,,,,,app-root,"","","","",,,,,,,,,,,,,2393,"",,,,,"{}"
+10,2026-04-11T09:44:16.244Z,6160,LINK_HOVER,"https://archive.org/search?query=origin+of+species",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+11,2026-04-11T09:44:16.437Z,6353,LINK_HOVER,"https://archive.org/search?query=origin+of+species",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+12,2026-04-11T09:44:16.567Z,6483,LINK_HOVER,"https://archive.org/search?query=origin+of+species",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+13,2026-04-11T09:44:16.589Z,6505,PAGE_LEAVE,"https://archive.org/search?query=origin+of+species",,,,,,,,"","","","",,,,,,,5879,,,,,,,"",,,,,"{}"
+14,2026-04-11T09:44:17.684Z,7600,TAB_HIDDEN,"https://archive.org/search?query=origin+of+species",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+15,2026-04-11T09:44:17.723Z,7639,PAGE_ENTER,"https://archive.org/details/expressionofemot1872darw",,,,,,,,"","","","",,,,,1937,,,1536,864,,,,,"",,,,,"{}"
+16,2026-04-11T09:44:17.990Z,7906,NAV_TIMING,"https://archive.org/details/expressionofemot1872darw",,,,,,,,"","","","",,,,,,,,,,,,,,"",1695,7299,,,"{}"
+17,2026-04-11T09:44:18.250Z,8166,FIRST_INTERACTION,"https://archive.org/details/expressionofemot1872darw",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+18,2026-04-11T09:44:19.099Z,9015,SCROLL_START,"https://archive.org/details/expressionofemot1872darw",,,,,,,,"","","","",,,0,,1937,,,,864,,,,,"",,,,,"{}"
+19,2026-04-11T09:44:19.166Z,9082,SCROLL_MILESTONE,"https://archive.org/details/expressionofemot1872darw",,,,,,,,"","","","",,,,,1937,,,,,,,,,"",,,,,"{}"
+20,2026-04-11T09:44:20.084Z,10000,SCROLL_END,"https://archive.org/details/expressionofemot1872darw",,,,,,,,"","","","",down,451,34,664,1937,,,,864,,,,918,"",,,,,"{}"
+21,2026-04-11T09:44:20.142Z,10058,WEB_VITAL,"https://archive.org/details/expressionofemot1872darw",,,,,,,,"","","","",,,,,,,,,,CLS,0.0009,,,"",,,,,"{}"
+22,2026-04-11T09:44:20.975Z,10891,SCROLL_START,"https://archive.org/details/expressionofemot1872darw",,,,,,,,"","","","",,,34,,1937,,,,864,,,,,"",,,,,"{}"
+23,2026-04-11T09:44:21.275Z,11191,SCROLL_END,"https://archive.org/details/expressionofemot1872darw",,,,,,,,"","","","",down,254,53,226,1937,,,,864,,,,300,"",,,,,"{}"
+24,2026-04-11T09:44:21.482Z,11398,LINK_HOVER,"https://archive.org/details/expressionofemot1872darw",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+25,2026-04-11T09:44:21.921Z,11837,LINK_HOVER,"https://archive.org/details/expressionofemot1872darw",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+26,2026-04-11T09:44:22.128Z,12044,LINK_HOVER,"https://archive.org/details/expressionofemot1872darw",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+27,2026-04-11T09:44:22.576Z,12492,LINK_HOVER,"https://archive.org/details/expressionofemot1872darw",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+28,2026-04-11T09:44:23.614Z,13530,ELEMENT_HOVER,"https://archive.org/details/expressionofemot1872darw",,,,,,,section,"","boxy white-bg item-download-options","DOWNLOAD OPTIONS
+download
+ 1 file
+CHOCR 
+download
+","",,,,,,,,,,,,,2097,"",,,,,"{}"
+29,2026-04-11T09:44:23.757Z,13673,LINK_HOVER,"https://archive.org/details/expressionofemot1872darw",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+30,2026-04-11T09:44:24.967Z,14883,ELEMENT_HOVER,"https://archive.org/details/expressionofemot1872darw",,,,,,,a,"","format-summary download-pill","PDF 
+download","/download/expressionofemot1872darw/expressionofemot1872darw.pdf",,,,,,,,,,,,,2062,"",,,,,"{}"
+31,2026-04-11T09:44:25.385Z,15301,LINK_HOVER,"https://archive.org/details/expressionofemot1872darw",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+32,2026-04-11T09:44:25.529Z,15445,FOCUS,"https://archive.org/details/expressionofemot1872darw",,,,,,,button,"","show-more-button","SHOW MORE","",,,,,,,,,,,,,,"",,,,,"{}"
+33,2026-04-11T09:44:26.648Z,16564,CLICK,"https://archive.org/details/expressionofemot1872darw",303,427,0,,,,div,"","show-more-button__text","SHOW MORE","",,,,,,,,1536,864,,,,,"",,,,,"{}"
+34,2026-04-11T09:44:26.671Z,16587,WEB_VITAL,"https://archive.org/details/expressionofemot1872darw",,,,,,,,"","","","",,,,,,,,,,FID,9,,,"",,,,,"{}"
+35,2026-04-11T09:44:27.161Z,17077,ELEMENT_HOVER,"https://archive.org/details/expressionofemot1872darw",,,,,,,dd,"","","Charles Darwin, autobiography","",,,,,,,,,,,,,3070,"",,,,,"{}"
+36,2026-04-11T09:44:27.543Z,17459,LINK_HOVER,"https://archive.org/details/expressionofemot1872darw",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+37,2026-04-11T09:44:27.987Z,17903,LINK_HOVER,"https://archive.org/details/expressionofemot1872darw",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+38,2026-04-11T09:44:28.049Z,17965,LINK_HOVER,"https://archive.org/details/expressionofemot1872darw",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+39,2026-04-11T09:44:28.298Z,18214,FOCUS,"https://archive.org/details/expressionofemot1872darw",,,,,,,button,"","BRicon book_right book_flip_next","Flip right","",,,,,,,,,,,,,,"",,,,,"{}"
+40,2026-04-11T09:44:28.671Z,18587,CLICK,"https://archive.org/details/expressionofemot1872darw",1302,494,0,,,,button,"","BRicon book_right book_flip_next","Flip right","",,,,,,,,1536,864,,,,,"",,,,,"{}"
+41,2026-04-11T09:44:31.100Z,21016,CLICK,"https://archive.org/details/expressionofemot1872darw/page/n1/mode/2up",1275,508,0,,,,button,"","BRicon book_right book_flip_next","","",,,,,,,,1536,864,,,,,"",,,,,"{}"
+42,2026-04-11T09:44:32.409Z,22325,ELEMENT_HOVER,"https://archive.org/details/expressionofemot1872darw/page/n1/mode/2up",,,,,,,br-mode-2up,"","br-mode-2up__root BRmode2up","Título original: Autobiography
+
+Charles Darwin, 18","",,,,,,,,,,,,,1899,"",,,,,"{}"
+43,2026-04-11T09:44:34.698Z,24614,CLICK,"https://archive.org/details/expressionofemot1872darw/page/n3/mode/2up",1264,485,0,,,,button,"","BRicon book_right book_flip_next","","",,,,,,,,1536,864,,,,,"",,,,,"{}"
+44,2026-04-11T09:44:37.699Z,27615,CLICK,"https://archive.org/details/expressionofemot1872darw/page/n5/mode/2up",1276,490,0,,,,div,"","BRicon book_right book_flip_next","","",,,,,,,,1536,864,,,,,"",,,,,"{}"
+45,2026-04-11T09:44:38.276Z,28192,ELEMENT_HOVER,"https://archive.org/details/expressionofemot1872darw/page/n5/mode/2up",,,,,,,br-mode-2up,"","br-mode-2up__root BRmode2up","Título original: Autobiography
+
+Charles Darwin, 18","",,,,,,,,,,,,,1238,"",,,,,"{}"
+46,2026-04-11T09:44:39.337Z,29253,SCROLL_START,"https://archive.org/details/expressionofemot1872darw/page/n5/mode/2up",,,,,,,,"","","","",,,15,,2202,,,,864,,,,,"",,,,,"{}"
+47,2026-04-11T09:44:40.368Z,30284,SCROLL_END,"https://archive.org/details/expressionofemot1872darw/page/n5/mode/2up",,,,,,,,"","","","",up,134,38,271,2202,,,,864,,,,1031,"",,,,,"{}"
+48,2026-04-11T09:44:40.419Z,30335,PAGE_LEAVE,"https://archive.org/details/expressionofemot1872darw/page/n5/mode/2up",,,,,,,,"","","","",,,,,,,17844,,,,,,,"",,,,,"{}"
+49,2026-04-11T09:44:41.854Z,31770,TAB_HIDDEN,"https://archive.org/details/expressionofemot1872darw/page/n5/mode/2up",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"

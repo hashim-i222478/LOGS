@@ -1,0 +1,71 @@
+﻿#,Timestamp,RelTime_ms,EventType,URL,X,Y,Button,IsRageClick,IsDeadClick,IsDoubleClick,ElementTag,ElementId,ElementClasses,ElementText,ElementHref,ScrollDir,ScrollPx,ScrollPct,ScrollSpeedPxS,DocHeight,KeyCount,TimeSpentMs,ViewportW,ViewportH,WebVitalMetric,WebVitalValue,IdleDurationMs,HoverDurationMs,FormAction,NavTiming_TTFB,NavTiming_LoadMs,MediaTag,MediaCurrentTime,Extra
+1,2026-04-01T18:22:15.678Z,94,PAGE_ENTER,"https://archive.org/search?query=title%3A%22descent+of+man%22+AND+creator%3A%22darwin%22",,,,,,,,"","","","",,,,,4914,,,1024,600,,,,,"",,,,,"{}"
+2,2026-04-01T18:22:15.977Z,393,NAV_TIMING,"https://archive.org/search?query=title%3A%22descent+of+man%22+AND+creator%3A%22darwin%22",,,,,,,,"","","","",,,,,,,,,,,,,,"",719,483,,,"{}"
+3,2026-04-01T18:22:16.036Z,452,WEB_VITAL,"https://archive.org/search?query=title%3A%22descent+of+man%22+AND+creator%3A%22darwin%22",,,,,,,,"","","","",,,,,,,,,,CLS,0.0002,,,"",,,,,"{}"
+4,2026-04-01T18:22:16.078Z,494,WEB_VITAL,"https://archive.org/search?query=title%3A%22descent+of+man%22+AND+creator%3A%22darwin%22",,,,,,,,"","","","",,,,,,,,,,CLS,0.0029,,,"",,,,,"{}"
+5,2026-04-01T18:22:17.009Z,1425,FIRST_INTERACTION,"https://archive.org/search?query=title%3A%22descent+of+man%22+AND+creator%3A%22darwin%22",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+6,2026-04-01T18:22:17.562Z,1978,SCROLL_START,"https://archive.org/search?query=title%3A%22descent+of+man%22+AND+creator%3A%22darwin%22",,,,,,,,"","","","",,,0,,4914,,,,600,,,,,"",,,,,"{}"
+7,2026-04-01T18:22:17.656Z,2072,SCROLL_MILESTONE,"https://archive.org/search?query=title%3A%22descent+of+man%22+AND+creator%3A%22darwin%22",,,,,,,,"","","","",,,,,4914,,,,,,,,,"",,,,,"{}"
+8,2026-04-01T18:22:18.486Z,2902,SCROLL_END,"https://archive.org/search?query=title%3A%22descent+of+man%22+AND+creator%3A%22darwin%22",,,,,,,,"","","","",down,146,25,870,4914,,,,600,,,,830,"",,,,,"{}"
+9,2026-04-01T18:22:19.245Z,3661,SCROLL_START,"https://archive.org/search?query=title%3A%22descent+of+man%22+AND+creator%3A%22darwin%22",,,,,,,,"","","","",,,25,,4914,,,,600,,,,,"",,,,,"{}"
+10,2026-04-01T18:22:20.346Z,4762,SCROLL_END,"https://archive.org/search?query=title%3A%22descent+of+man%22+AND+creator%3A%22darwin%22",,,,,,,,"","","","",up,213,15,498,4914,,,,600,,,,1101,"",,,,,"{}"
+11,2026-04-01T18:22:20.775Z,5191,ELEMENT_HOVER,"https://archive.org/search?query=title%3A%22descent+of+man%22+AND+creator%3A%22darwin%22",,,,,,,app-root,"","","","",,,,,,,,,,,,,1352,"",,,,,"{}"
+12,2026-04-01T18:22:20.862Z,5278,LINK_HOVER,"https://archive.org/search?query=title%3A%22descent+of+man%22+AND+creator%3A%22darwin%22",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+13,2026-04-01T18:22:21.212Z,5628,LINK_HOVER,"https://archive.org/search?query=title%3A%22descent+of+man%22+AND+creator%3A%22darwin%22",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+14,2026-04-01T18:22:21.468Z,5884,LINK_HOVER,"https://archive.org/search?query=title%3A%22descent+of+man%22+AND+creator%3A%22darwin%22",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+15,2026-04-01T18:22:21.562Z,5978,LINK_HOVER,"https://archive.org/search?query=title%3A%22descent+of+man%22+AND+creator%3A%22darwin%22",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+16,2026-04-01T18:22:21.611Z,6027,PAGE_LEAVE,"https://archive.org/search?query=title%3A%22descent+of+man%22+AND+creator%3A%22darwin%22",,,,,,,,"","","","",,,,,,,10170,,,,,,,"",,,,,"{}"
+17,2026-04-01T18:22:22.866Z,7282,TAB_HIDDEN,"https://archive.org/search?query=title%3A%22descent+of+man%22+AND+creator%3A%22darwin%22",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+18,2026-04-01T18:22:22.965Z,7381,PAGE_ENTER,"https://archive.org/details/darwin-charles-autobiografia",,,,,,,,"","","","",,,,,2107,,,1024,600,,,,,"",,,,,"{}"
+19,2026-04-01T18:22:23.083Z,7499,NAV_TIMING,"https://archive.org/details/darwin-charles-autobiografia",,,,,,,,"","","","",,,,,,,,,,,,,,"",2239,4950,,,"{}"
+20,2026-04-01T18:22:24.825Z,9241,FIRST_INTERACTION,"https://archive.org/details/darwin-charles-autobiografia",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+21,2026-04-01T18:22:25.687Z,10103,SCROLL_START,"https://archive.org/details/darwin-charles-autobiografia",,,,,,,,"","","","",,,0,,2107,,,,600,,,,,"",,,,,"{}"
+22,2026-04-01T18:22:25.742Z,10158,SCROLL_MILESTONE,"https://archive.org/details/darwin-charles-autobiografia",,,,,,,,"","","","",,,,,2107,,,,,,,,,"",,,,,"{}"
+23,2026-04-01T18:22:26.451Z,10867,SCROLL_END,"https://archive.org/details/darwin-charles-autobiografia",,,,,,,,"","","","",down,599,23,639,2107,,,,600,,,,709,"",,,,,"{}"
+24,2026-04-01T18:22:26.516Z,10932,WEB_VITAL,"https://archive.org/details/darwin-charles-autobiografia",,,,,,,,"","","","",,,,,,,,,,CLS,0.004,,,"",,,,,"{}"
+25,2026-04-01T18:22:26.961Z,11377,LINK_HOVER,"https://archive.org/details/darwin-charles-autobiografia",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+26,2026-04-01T18:22:27.358Z,11774,LINK_HOVER,"https://archive.org/details/darwin-charles-autobiografia",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+27,2026-04-01T18:22:27.599Z,12015,LINK_HOVER,"https://archive.org/details/darwin-charles-autobiografia",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+28,2026-04-01T18:22:28.157Z,12573,LINK_HOVER,"https://archive.org/details/darwin-charles-autobiografia",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+29,2026-04-01T18:22:28.716Z,13132,LINK_HOVER,"https://archive.org/details/darwin-charles-autobiografia",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+30,2026-04-01T18:22:30.648Z,15064,ELEMENT_HOVER,"https://archive.org/details/darwin-charles-autobiografia",,,,,,,section,"","boxy white-bg item-download-options","DOWNLOAD OPTIONS
+download
+ 1 file
+CHOCR 
+download
+","",,,,,,,,,,,,,2304,"",,,,,"{}"
+31,2026-04-01T18:22:30.971Z,15387,LINK_HOVER,"https://archive.org/details/darwin-charles-autobiografia",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+32,2026-04-01T18:22:31.105Z,15521,LINK_HOVER,"https://archive.org/details/darwin-charles-autobiografia",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+33,2026-04-01T18:22:31.589Z,16005,LINK_HOVER,"https://archive.org/details/darwin-charles-autobiografia",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+34,2026-04-01T18:22:33.122Z,17538,ELEMENT_HOVER,"https://archive.org/details/darwin-charles-autobiografia",,,,,,,a,"","format-summary download-pill","PDF 
+download","/download/darwin-charles-autobiografia/darwin_charles_autobiografia.pdf",,,,,,,,,,,,,2563,"",,,,,"{}"
+35,2026-04-01T18:22:33.356Z,17772,LINK_HOVER,"https://archive.org/details/darwin-charles-autobiografia",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+36,2026-04-01T18:22:33.496Z,17912,FOCUS,"https://archive.org/details/darwin-charles-autobiografia",,,,,,,button,"","show-more-button","SHOW MORE","",,,,,,,,,,,,,,"",,,,,"{}"
+37,2026-04-01T18:22:34.301Z,18717,CLICK,"https://archive.org/details/darwin-charles-autobiografia",321,442,0,,,,div,"","show-more-button__text","SHOW MORE","",,,,,,,,1024,600,,,,,"",,,,,"{}"
+38,2026-04-01T18:22:34.368Z,18784,WEB_VITAL,"https://archive.org/details/darwin-charles-autobiografia",,,,,,,,"","","","",,,,,,,,,,FID,7,,,"",,,,,"{}"
+39,2026-04-01T18:22:34.588Z,19004,LINK_HOVER,"https://archive.org/details/darwin-charles-autobiografia",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+40,2026-04-01T18:22:35.092Z,19508,LINK_HOVER,"https://archive.org/details/darwin-charles-autobiografia",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+41,2026-04-01T18:22:35.420Z,19836,FOCUS,"https://archive.org/details/darwin-charles-autobiografia",,,,,,,a,"","format-summary download-pill","FULL TEXT 
+download","/stream/darwin-charles-autobiografia/darwin_charles_autobiografia_djvu.txt",,,,,,,,,,,,,,"",,,,,"{}"
+42,2026-04-01T18:22:36.879Z,21295,CLICK,"https://archive.org/details/darwin-charles-autobiografia",1010,330,0,,,,span,"","iconochive-download","","",,,,,,,,1024,600,,,,,"",,,,,"{}"
+43,2026-04-01T18:22:36.924Z,21340,WEB_VITAL,"https://archive.org/details/darwin-charles-autobiografia",,,,,,,,"","","","",,,,,,,,,,FID,9,,,"",,,,,"{}"
+44,2026-04-01T18:22:36.943Z,21359,PAGE_LEAVE,"https://archive.org/details/darwin-charles-autobiografia",,,,,,,,"","","","",,,,,,,13759,,,,,,,"",,,,,"{}"
+45,2026-04-01T18:22:38.517Z,22933,TAB_HIDDEN,"https://archive.org/details/darwin-charles-autobiografia",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+46,2026-04-01T18:22:38.593Z,23009,PAGE_ENTER,"https://archive.org/stream/darwin-charles-autobiografia/darwin_charles_autobiografia_djvu.txt",,,,,,,,"","","","",,,,,76621,,,1024,600,,,,,"",,,,,"{}"
+47,2026-04-01T18:22:38.708Z,23124,NAV_TIMING,"https://archive.org/stream/darwin-charles-autobiografia/darwin_charles_autobiografia_djvu.txt",,,,,,,,"","","","",,,,,,,,,,,,,,"",925,5621,,,"{}"
+48,2026-04-01T18:22:39.200Z,23616,FIRST_INTERACTION,"https://archive.org/stream/darwin-charles-autobiografia/darwin_charles_autobiografia_djvu.txt",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+49,2026-04-01T18:22:40.269Z,24685,SCROLL_START,"https://archive.org/stream/darwin-charles-autobiografia/darwin_charles_autobiografia_djvu.txt",,,,,,,,"","","","",,,0,,76621,,,,600,,,,,"",,,,,"{}"
+50,2026-04-01T18:22:40.677Z,25093,SCROLL_END,"https://archive.org/stream/darwin-charles-autobiografia/darwin_charles_autobiografia_djvu.txt",,,,,,,,"","","","",down,324,0,217,76621,,,,600,,,,408,"",,,,,"{}"
+51,2026-04-01T18:22:42.571Z,26987,ELEMENT_HOVER,"https://archive.org/stream/darwin-charles-autobiografia/darwin_charles_autobiografia_djvu.txt",,,,,,,pre,"","","INOLO JOlEOINSIN 
+
+
+Charles Darwin 
+
+
+BIBLIOTECA D","",,,,,,,,,,,,,1766,"",,,,,"{}"
+52,2026-04-01T18:22:43.013Z,27429,LINK_HOVER,"https://archive.org/stream/darwin-charles-autobiografia/darwin_charles_autobiografia_djvu.txt",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+53,2026-04-01T18:22:43.096Z,27512,LINK_HOVER,"https://archive.org/stream/darwin-charles-autobiografia/darwin_charles_autobiografia_djvu.txt",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+54,2026-04-01T18:22:43.303Z,27719,LINK_HOVER,"https://archive.org/stream/darwin-charles-autobiografia/darwin_charles_autobiografia_djvu.txt",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+55,2026-04-01T18:22:43.813Z,28229,LINK_HOVER,"https://archive.org/stream/darwin-charles-autobiografia/darwin_charles_autobiografia_djvu.txt",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+56,2026-04-01T18:22:43.870Z,28286,PAGE_LEAVE,"https://archive.org/stream/darwin-charles-autobiografia/darwin_charles_autobiografia_djvu.txt",,,,,,,,"","","","",,,,,,,22155,,,,,,,"",,,,,"{}"
+57,2026-04-01T18:22:44.979Z,29395,TAB_HIDDEN,"https://archive.org/stream/darwin-charles-autobiografia/darwin_charles_autobiografia_djvu.txt",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"

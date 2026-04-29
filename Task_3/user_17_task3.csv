@@ -1,0 +1,65 @@
+﻿#,Timestamp,RelTime_ms,EventType,URL,X,Y,Button,IsRageClick,IsDeadClick,IsDoubleClick,ElementTag,ElementId,ElementClasses,ElementText,ElementHref,ScrollDir,ScrollPx,ScrollPct,ScrollSpeedPxS,DocHeight,KeyCount,TimeSpentMs,ViewportW,ViewportH,WebVitalMetric,WebVitalValue,IdleDurationMs,HoverDurationMs,FormAction,NavTiming_TTFB,NavTiming_LoadMs,MediaTag,MediaCurrentTime,Extra
+1,2026-04-13T10:43:06.343Z,97,PAGE_ENTER,"https://archive.org/search?query=charles+darwin",,,,,,,,"","","","",,,,,4720,,,1024,600,,,,,"",,,,,"{}"
+2,2026-04-13T10:43:06.519Z,273,NAV_TIMING,"https://archive.org/search?query=charles+darwin",,,,,,,,"","","","",,,,,,,,,,,,,,"",1896,591,,,"{}"
+3,2026-04-13T10:43:06.597Z,351,WEB_VITAL,"https://archive.org/search?query=charles+darwin",,,,,,,,"","","","",,,,,,,,,,CLS,0.0013,,,"",,,,,"{}"
+4,2026-04-13T10:43:06.667Z,421,WEB_VITAL,"https://archive.org/search?query=charles+darwin",,,,,,,,"","","","",,,,,,,,,,CLS,0.0006,,,"",,,,,"{}"
+5,2026-04-13T10:43:07.342Z,1096,FIRST_INTERACTION,"https://archive.org/search?query=charles+darwin",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+6,2026-04-13T10:43:08.448Z,2202,SCROLL_START,"https://archive.org/search?query=charles+darwin",,,,,,,,"","","","",,,0,,4720,,,,600,,,,,"",,,,,"{}"
+7,2026-04-13T10:43:09.635Z,3389,SCROLL_END,"https://archive.org/search?query=charles+darwin",,,,,,,,"","","","",down,383,19,97,4720,,,,600,,,,1187,"",,,,,"{}"
+8,2026-04-13T10:43:10.653Z,4407,CLICK,"https://archive.org/search?query=charles+darwin",453,432,0,,YES,,app-root,"","","","",,,,,,,,1024,600,,,,,"",,,,,"{}"
+9,2026-04-13T10:43:11.825Z,5579,ELEMENT_HOVER,"https://archive.org/search?query=charles+darwin",,,,,,,app-root,"","","","",,,,,,,,,,,,,3245,"",,,,,"{}"
+10,2026-04-13T10:43:12.224Z,5978,LINK_HOVER,"https://archive.org/search?query=charles+darwin",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+11,2026-04-13T10:43:12.403Z,6157,LINK_HOVER,"https://archive.org/search?query=charles+darwin",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+12,2026-04-13T10:43:12.802Z,6556,LINK_HOVER,"https://archive.org/search?query=charles+darwin",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+13,2026-04-13T10:43:12.847Z,6601,PAGE_LEAVE,"https://archive.org/search?query=charles+darwin",,,,,,,,"","","","",,,,,,,12836,,,,,,,"",,,,,"{}"
+14,2026-04-13T10:43:14.527Z,8281,TAB_HIDDEN,"https://archive.org/search?query=charles+darwin",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+15,2026-04-13T10:43:14.602Z,8356,PAGE_ENTER,"https://archive.org/details/voyageofbeagle00darwrich",,,,,,,,"","","","",,,,,1900,,,1024,600,,,,,"",,,,,"{}"
+16,2026-04-13T10:43:14.809Z,8563,NAV_TIMING,"https://archive.org/details/voyageofbeagle00darwrich",,,,,,,,"","","","",,,,,,,,,,,,,,"",4216,5237,,,"{}"
+17,2026-04-13T10:43:14.820Z,8574,WEB_VITAL,"https://archive.org/details/voyageofbeagle00darwrich",,,,,,,,"","","","",,,,,,,,,,CLS,0.0037,,,"",,,,,"{}"
+18,2026-04-13T10:43:15.364Z,9118,FIRST_INTERACTION,"https://archive.org/details/voyageofbeagle00darwrich",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+19,2026-04-13T10:43:16.021Z,9775,SCROLL_START,"https://archive.org/details/voyageofbeagle00darwrich",,,,,,,,"","","","",,,0,,1900,,,,600,,,,,"",,,,,"{}"
+20,2026-04-13T10:43:16.105Z,9859,SCROLL_MILESTONE,"https://archive.org/details/voyageofbeagle00darwrich",,,,,,,,"","","","",,,,,1900,,,,,,,,,"",,,,,"{}"
+21,2026-04-13T10:43:16.805Z,10559,SCROLL_END,"https://archive.org/details/voyageofbeagle00darwrich",,,,,,,,"","","","",down,536,44,585,1900,,,,600,,,,700,"",,,,,"{}"
+22,2026-04-13T10:43:17.400Z,11154,SCROLL_START,"https://archive.org/details/voyageofbeagle00darwrich",,,,,,,,"","","","",,,44,,1900,,,,600,,,,,"",,,,,"{}"
+23,2026-04-13T10:43:17.472Z,11226,SCROLL_MILESTONE,"https://archive.org/details/voyageofbeagle00darwrich",,,,,,,,"","","","",,,,,1900,,,,,,,,,"",,,,,"{}"
+24,2026-04-13T10:43:17.689Z,11443,SCROLL_END,"https://archive.org/details/voyageofbeagle00darwrich",,,,,,,,"","","","",down,146,64,490,1900,,,,600,,,,217,"",,,,,"{}"
+25,2026-04-13T10:43:18.050Z,11804,LINK_HOVER,"https://archive.org/details/voyageofbeagle00darwrich",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+26,2026-04-13T10:43:18.259Z,12013,LINK_HOVER,"https://archive.org/details/voyageofbeagle00darwrich",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+27,2026-04-13T10:43:18.987Z,12741,ELEMENT_HOVER,"https://archive.org/details/voyageofbeagle00darwrich",,,,,,,section,"","boxy white-bg item-download-options","DOWNLOAD OPTIONS
+download
+ 1 file
+CHOCR 
+download
+","",,,,,,,,,,,,,2667,"",,,,,"{}"
+28,2026-04-13T10:43:19.119Z,12873,LINK_HOVER,"https://archive.org/details/voyageofbeagle00darwrich",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+29,2026-04-13T10:43:19.589Z,13343,LINK_HOVER,"https://archive.org/details/voyageofbeagle00darwrich",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+30,2026-04-13T10:43:19.641Z,13395,LINK_HOVER,"https://archive.org/details/voyageofbeagle00darwrich",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+31,2026-04-13T10:43:20.978Z,14732,ELEMENT_HOVER,"https://archive.org/details/voyageofbeagle00darwrich",,,,,,,a,"","format-summary download-pill","FULL TEXT 
+download","/stream/voyageofbeagle00darwrich/voyageofbeagle00darwrich_djvu.txt",,,,,,,,,,,,,1450,"",,,,,"{}"
+32,2026-04-13T10:43:21.425Z,15179,LINK_HOVER,"https://archive.org/details/voyageofbeagle00darwrich",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+33,2026-04-13T10:43:21.691Z,15445,FOCUS,"https://archive.org/details/voyageofbeagle00darwrich",,,,,,,a,"","format-summary download-pill","FULL TEXT 
+download","/stream/voyageofbeagle00darwrich/voyageofbeagle00darwrich_djvu.txt",,,,,,,,,,,,,,"",,,,,"{}"
+34,2026-04-13T10:43:23.122Z,16876,CLICK,"https://archive.org/details/voyageofbeagle00darwrich",1004,374,0,,,,a,"","iconochive-download","FULL TEXT 
+download","",,,,,,,,1024,600,,,,,"",,,,,"{}"
+35,2026-04-13T10:43:23.187Z,16941,WEB_VITAL,"https://archive.org/details/voyageofbeagle00darwrich",,,,,,,,"","","","",,,,,,,,,,FID,3,,,"",,,,,"{}"
+36,2026-04-13T10:43:23.226Z,16980,PAGE_LEAVE,"https://archive.org/details/voyageofbeagle00darwrich",,,,,,,,"","","","",,,,,,,2600,,,,,,,"",,,,,"{}"
+37,2026-04-13T10:43:24.749Z,18503,TAB_HIDDEN,"https://archive.org/details/voyageofbeagle00darwrich",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+38,2026-04-13T10:43:24.810Z,18564,PAGE_ENTER,"https://archive.org/stream/voyageofbeagle00darwrich/voyageofbeagle00darwrich_djvu.txt",,,,,,,,"","","","",,,,,54532,,,1024,600,,,,,"",,,,,"{}"
+39,2026-04-13T10:43:25.056Z,18810,NAV_TIMING,"https://archive.org/stream/voyageofbeagle00darwrich/voyageofbeagle00darwrich_djvu.txt",,,,,,,,"","","","",,,,,,,,,,,,,,"",714,3170,,,"{}"
+40,2026-04-13T10:43:25.839Z,19593,FIRST_INTERACTION,"https://archive.org/stream/voyageofbeagle00darwrich/voyageofbeagle00darwrich_djvu.txt",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+41,2026-04-13T10:43:26.560Z,20314,SCROLL_START,"https://archive.org/stream/voyageofbeagle00darwrich/voyageofbeagle00darwrich_djvu.txt",,,,,,,,"","","","",,,0,,54532,,,,600,,,,,"",,,,,"{}"
+42,2026-04-13T10:43:27.049Z,20803,SCROLL_END,"https://archive.org/stream/voyageofbeagle00darwrich/voyageofbeagle00darwrich_djvu.txt",,,,,,,,"","","","",down,255,0,381,54532,,,,600,,,,489,"",,,,,"{}"
+43,2026-04-13T10:43:27.812Z,21566,ELEMENT_HOVER,"https://archive.org/stream/voyageofbeagle00darwrich/voyageofbeagle00darwrich_djvu.txt",,,,,,,pre,"","","INOLO JOlEOINSIN 
+
+
+Charles Darwin 
+
+
+BIBLIOTECA D","",,,,,,,,,,,,,2830,"",,,,,"{}"
+44,2026-04-13T10:43:33.591Z,27345,IDLE_START,"https://archive.org/stream/voyageofbeagle00darwrich/voyageofbeagle00darwrich_djvu.txt",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+45,2026-04-13T10:43:36.931Z,30685,IDLE_END,"https://archive.org/stream/voyageofbeagle00darwrich/voyageofbeagle00darwrich_djvu.txt",,,,,,,,"","","","",,,,,,,,,,,,3340,,"",,,,,"{}"
+46,2026-04-13T10:43:37.083Z,30837,LINK_HOVER,"https://archive.org/stream/voyageofbeagle00darwrich/voyageofbeagle00darwrich_djvu.txt",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+47,2026-04-13T10:43:37.395Z,31149,LINK_HOVER,"https://archive.org/stream/voyageofbeagle00darwrich/voyageofbeagle00darwrich_djvu.txt",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+48,2026-04-13T10:43:37.875Z,31629,LINK_HOVER,"https://archive.org/stream/voyageofbeagle00darwrich/voyageofbeagle00darwrich_djvu.txt",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+49,2026-04-13T10:43:37.940Z,31694,PAGE_LEAVE,"https://archive.org/stream/voyageofbeagle00darwrich/voyageofbeagle00darwrich_djvu.txt",,,,,,,,"","","","",,,,,,,18987,,,,,,,"",,,,,"{}"
+50,2026-04-13T10:43:38.985Z,32739,TAB_HIDDEN,"https://archive.org/stream/voyageofbeagle00darwrich/voyageofbeagle00darwrich_djvu.txt",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"

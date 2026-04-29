@@ -1,0 +1,65 @@
+﻿#,Timestamp,RelTime_ms,EventType,URL,X,Y,Button,IsRageClick,IsDeadClick,IsDoubleClick,ElementTag,ElementId,ElementClasses,ElementText,ElementHref,ScrollDir,ScrollPx,ScrollPct,ScrollSpeedPxS,DocHeight,KeyCount,TimeSpentMs,ViewportW,ViewportH,WebVitalMetric,WebVitalValue,IdleDurationMs,HoverDurationMs,FormAction,NavTiming_TTFB,NavTiming_LoadMs,MediaTag,MediaCurrentTime,Extra
+1,2026-04-07T15:12:38.238Z,55,PAGE_ENTER,"https://archive.org/search?query=darwin+beagle+voyage",,,,,,,,"","","","",,,,,4802,,,1440,810,,,,,"",,,,,"{}"
+2,2026-04-07T15:12:38.529Z,346,NAV_TIMING,"https://archive.org/search?query=darwin+beagle+voyage",,,,,,,,"","","","",,,,,,,,,,,,,,"",3654,2175,,,"{}"
+3,2026-04-07T15:12:38.566Z,383,WEB_VITAL,"https://archive.org/search?query=darwin+beagle+voyage",,,,,,,,"","","","",,,,,,,,,,CLS,0.0043,,,"",,,,,"{}"
+4,2026-04-07T15:12:38.619Z,436,WEB_VITAL,"https://archive.org/search?query=darwin+beagle+voyage",,,,,,,,"","","","",,,,,,,,,,CLS,0.002,,,"",,,,,"{}"
+5,2026-04-07T15:12:40.286Z,2103,FIRST_INTERACTION,"https://archive.org/search?query=darwin+beagle+voyage",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+6,2026-04-07T15:12:41.179Z,2996,SCROLL_START,"https://archive.org/search?query=darwin+beagle+voyage",,,,,,,,"","","","",,,0,,4802,,,,810,,,,,"",,,,,"{}"
+7,2026-04-07T15:12:42.153Z,3970,SCROLL_END,"https://archive.org/search?query=darwin+beagle+voyage",,,,,,,,"","","","",down,280,7,403,4802,,,,810,,,,974,"",,,,,"{}"
+8,2026-04-07T15:12:42.628Z,4445,SCROLL_START,"https://archive.org/search?query=darwin+beagle+voyage",,,,,,,,"","","","",,,7,,4802,,,,810,,,,,"",,,,,"{}"
+9,2026-04-07T15:12:43.195Z,5012,SCROLL_END,"https://archive.org/search?query=darwin+beagle+voyage",,,,,,,,"","","","",down,43,29,515,4802,,,,810,,,,567,"",,,,,"{}"
+10,2026-04-07T15:12:44.350Z,6167,SCROLL_START,"https://archive.org/search?query=darwin+beagle+voyage",,,,,,,,"","","","",,,29,,4802,,,,810,,,,,"",,,,,"{}"
+11,2026-04-07T15:12:44.905Z,6722,SCROLL_END,"https://archive.org/search?query=darwin+beagle+voyage",,,,,,,,"","","","",down,81,51,553,4802,,,,810,,,,555,"",,,,,"{}"
+12,2026-04-07T15:12:45.087Z,6904,LINK_HOVER,"https://archive.org/search?query=darwin+beagle+voyage",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+13,2026-04-07T15:12:45.358Z,7175,LINK_HOVER,"https://archive.org/search?query=darwin+beagle+voyage",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+14,2026-04-07T15:12:45.424Z,7241,PAGE_LEAVE,"https://archive.org/search?query=darwin+beagle+voyage",,,,,,,,"","","","",,,,,,,17247,,,,,,,"",,,,,"{}"
+15,2026-04-07T15:12:46.843Z,8660,TAB_HIDDEN,"https://archive.org/search?query=darwin+beagle+voyage",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+16,2026-04-07T15:12:46.895Z,8712,PAGE_ENTER,"https://archive.org/details/theoriginofspec01darwgoog",,,,,,,,"","","","",,,,,2100,,,1440,810,,,,,"",,,,,"{}"
+17,2026-04-07T15:12:47.013Z,8830,NAV_TIMING,"https://archive.org/details/theoriginofspec01darwgoog",,,,,,,,"","","","",,,,,,,,,,,,,,"",4422,3683,,,"{}"
+18,2026-04-07T15:12:47.044Z,8861,WEB_VITAL,"https://archive.org/details/theoriginofspec01darwgoog",,,,,,,,"","","","",,,,,,,,,,CLS,0.0005,,,"",,,,,"{}"
+19,2026-04-07T15:12:47.064Z,8881,WEB_VITAL,"https://archive.org/details/theoriginofspec01darwgoog",,,,,,,,"","","","",,,,,,,,,,LCP,4932,,,"",,,,,"{}"
+20,2026-04-07T15:12:48.135Z,9952,FIRST_INTERACTION,"https://archive.org/details/theoriginofspec01darwgoog",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+21,2026-04-07T15:12:48.982Z,10799,SCROLL_START,"https://archive.org/details/theoriginofspec01darwgoog",,,,,,,,"","","","",,,0,,2100,,,,810,,,,,"",,,,,"{}"
+22,2026-04-07T15:12:49.031Z,10848,SCROLL_MILESTONE,"https://archive.org/details/theoriginofspec01darwgoog",,,,,,,,"","","","",,,,,2100,,,,,,,,,"",,,,,"{}"
+23,2026-04-07T15:12:49.459Z,11276,SCROLL_END,"https://archive.org/details/theoriginofspec01darwgoog",,,,,,,,"","","","",down,395,20,637,2100,,,,810,,,,428,"",,,,,"{}"
+24,2026-04-07T15:12:49.565Z,11382,LINK_HOVER,"https://archive.org/details/theoriginofspec01darwgoog",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+25,2026-04-07T15:12:49.831Z,11648,LINK_HOVER,"https://archive.org/details/theoriginofspec01darwgoog",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+26,2026-04-07T15:12:50.334Z,12151,LINK_HOVER,"https://archive.org/details/theoriginofspec01darwgoog",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+27,2026-04-07T15:12:51.751Z,13568,ELEMENT_HOVER,"https://archive.org/details/theoriginofspec01darwgoog",,,,,,,div,"","format-group","download
+ 1 file
+PDF 
+download
+
+For users with p","",,,,,,,,,,,,,1855,"",,,,,"{}"
+28,2026-04-07T15:12:51.930Z,13747,LINK_HOVER,"https://archive.org/details/theoriginofspec01darwgoog",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+29,2026-04-07T15:12:52.342Z,14159,LINK_HOVER,"https://archive.org/details/theoriginofspec01darwgoog",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+30,2026-04-07T15:12:52.797Z,14614,FOCUS,"https://archive.org/details/theoriginofspec01darwgoog",,,,,,,button,"","BRicon book_right book_flip_next","Flip right","",,,,,,,,,,,,,,"",,,,,"{}"
+31,2026-04-07T15:12:53.265Z,15082,CLICK,"https://archive.org/details/theoriginofspec01darwgoog",1310,473,0,,,,button,"","BRicon book_right book_flip_next","Flip right","",,,,,,,,1440,810,,,,,"",,,,,"{}"
+32,2026-04-07T15:12:55.509Z,17326,ELEMENT_HOVER,"https://archive.org/details/theoriginofspec01darwgoog/page/n1/mode/2up",,,,,,,br-mode-2up,"","br-mode-2up__root BRmode2up","Título original: Autobiography
+
+Charles Darwin, 18","",,,,,,,,,,,,,3290,"",,,,,"{}"
+33,2026-04-07T15:12:56.913Z,18730,CLICK,"https://archive.org/details/theoriginofspec01darwgoog/page/n1/mode/2up",1267,484,0,,,,button,"","BRicon book_right book_flip_next","Flip right","",,,,,,,,1440,810,,,,,"",,,,,"{}"
+34,2026-04-07T15:12:57.262Z,19079,SCROLL_START,"https://archive.org/details/theoriginofspec01darwgoog/page/n1/mode/2up",,,,,,,,"","","","",,,18,,2090,,,,810,,,,,"",,,,,"{}"
+35,2026-04-07T15:12:58.434Z,20251,SCROLL_END,"https://archive.org/details/theoriginofspec01darwgoog/page/n1/mode/2up",,,,,,,,"","","","",down,103,32,263,2090,,,,810,,,,1172,"",,,,,"{}"
+36,2026-04-07T15:12:58.897Z,20714,SCROLL_START,"https://archive.org/details/theoriginofspec01darwgoog/page/n1/mode/2up",,,,,,,,"","","","",,,57,,2100,,,,810,,,,,"",,,,,"{}"
+37,2026-04-07T15:12:59.195Z,21012,SCROLL_END,"https://archive.org/details/theoriginofspec01darwgoog/page/n1/mode/2up",,,,,,,,"","","","",down,290,63,195,2100,,,,810,,,,298,"",,,,,"{}"
+38,2026-04-07T15:12:59.293Z,21110,LINK_HOVER,"https://archive.org/details/theoriginofspec01darwgoog/page/n1/mode/2up",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+39,2026-04-07T15:13:00.036Z,21853,ELEMENT_HOVER,"https://archive.org/details/theoriginofspec01darwgoog/page/n1/mode/2up",,,,,,,section,"","boxy white-bg item-download-options","DOWNLOAD OPTIONS
+download
+ 1 file
+CHOCR 
+download
+","",,,,,,,,,,,,,2182,"",,,,,"{}"
+40,2026-04-07T15:13:01.025Z,22842,ELEMENT_HOVER,"https://archive.org/details/theoriginofspec01darwgoog/page/n1/mode/2up",,,,,,,a,"","format-summary download-pill","EPUB 
+download","/download/theoriginofspec01darwgoog/theoriginofspec01darwgoog.epub",,,,,,,,,,,,,2434,"",,,,,"{}"
+41,2026-04-07T15:13:01.483Z,23300,LINK_HOVER,"https://archive.org/details/theoriginofspec01darwgoog/page/n1/mode/2up",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+42,2026-04-07T15:13:01.780Z,23597,FOCUS,"https://archive.org/details/theoriginofspec01darwgoog/page/n1/mode/2up",,,,,,,a,"","format-summary download-pill","EPUB 
+download","/download/theoriginofspec01darwgoog/theoriginofspec01darwgoog.epub",,,,,,,,,,,,,,"",,,,,"{}"
+43,2026-04-07T15:13:02.739Z,24556,CLICK,"https://archive.org/details/theoriginofspec01darwgoog/page/n1/mode/2up",1106,484,0,,,,span,"","iconochive-download","","",,,,,,,,1440,810,,,,,"",,,,,"{}"
+44,2026-04-07T15:13:02.772Z,24589,WEB_VITAL,"https://archive.org/details/theoriginofspec01darwgoog/page/n1/mode/2up",,,,,,,,"","","","",,,,,,,,,,FID,4,,,"",,,,,"{}"
+45,2026-04-07T15:13:02.829Z,24646,PAGE_LEAVE,"https://archive.org/details/theoriginofspec01darwgoog/page/n1/mode/2up",,,,,,,,"","","","",,,,,,,2307,,,,,,,"",,,,,"{}"
+46,2026-04-07T15:13:04.784Z,26601,TAB_HIDDEN,"https://archive.org/details/theoriginofspec01darwgoog/page/n1/mode/2up",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
+47,2026-04-07T15:13:04.865Z,26682,PAGE_ENTER,"https://dn856715.ca.archive.org/0/items/theoriginofspec01darwgoog/theoriginofspec01darwgoog.pdf",,,,,,,,"","","","",,,,,810,,,1440,810,,,,,"",,,,,"{}"
+48,2026-04-07T15:13:05.124Z,26941,NAV_TIMING,"https://dn856715.ca.archive.org/0/items/theoriginofspec01darwgoog/theoriginofspec01darwgoog.pdf",,,,,,,,"","","","",,,,,,,,,,,,,,"",1409,2442,,,"{}"
+49,2026-04-07T15:13:05.217Z,27034,PAGE_LEAVE,"https://dn856715.ca.archive.org/0/items/theoriginofspec01darwgoog/theoriginofspec01darwgoog.pdf",,,,,,,,"","","","",,,,,,,5496,,,,,,,"",,,,,"{}"
+50,2026-04-07T15:13:05.879Z,27696,TAB_HIDDEN,"https://dn856715.ca.archive.org/0/items/theoriginofspec01darwgoog/theoriginofspec01darwgoog.pdf",,,,,,,,"","","","",,,,,,,,,,,,,,"",,,,,"{}"
